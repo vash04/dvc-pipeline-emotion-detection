@@ -1,0 +1,4 @@
+[core]
+    remote = mydvcpipelineremote
+['remote "mydvcpipelineremote"']
+    url = C:\Users\joshi\AppData\Local\Temp
